@@ -1,58 +1,50 @@
 # Image Processing Toolkit
 
 ## 1. Project Overview
+Image Processing Toolkit is a simple image processing application built with Python, OpenCV, and Streamlit.
 
-Image Processing Toolkit is a simple image processing application developed using Python, OpenCV, and Streamlit.
-
-Users can upload images and apply various image processing techniques through an easy-to-use web interface.
+Users can upload images and apply various image processing techniques through a web-based interface.
 
 ## 2. Main Features
-
-- **Image Upload:** Upload JPG, JPEG, and PNG images.
-- **Grayscale Conversion:** Convert color images into grayscale images.
-- **Gaussian Blur:** Apply a blur effect to images.
-- **Edge Detection:** Detect image edges using the Canny algorithm.
-- **Image Resizing:** Adjust image dimensions while maintaining its aspect ratio.
-- **Brightness Adjustment:** Control image brightness.
-- **Contrast Adjustment:** Adjust image contrast.
-- **Image Rotation:** Rotate images by 90, 180, or 270 degrees.
-- **Image Download:** Download processed images in PNG format.
+- Upload images (JPG, JPEG, PNG)
+- Convert images to grayscale
+- Apply Gaussian Blur
+- Detect edges using Canny Edge Detection
+- Resize images
+- Adjust brightness and contrast
+- Rotate images
+- Download processed images as PNG files
 
 ## 3. Technologies Used
-
 - Python
 - OpenCV
-- NumPy
 - Streamlit
+- NumPy
 
 ## 4. Project Structure
-
 ```text
 Image-Processing-Toolkit/
-│
+├── examples/
 ├── main.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-│
-└── examples/
-    ├── original.jpg
-    ├── result.png
-    ├── sample2.jpg
-    └── sample3.jpg
+└── .gitignore
 ```
 
-## 5. Installation
+## 5. Application Screenshots
+
+### Original Image
+![Original Application](examples/app_original.png)
+
+### Processed Image
+![Processed Application](examples/app_result.png)
+
+## 6. Installation
 
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-Move to the project directory:
-
-```bash
+git clone https://github.com/wodjs0811-byte/Image-Processing-Toolkit.git
 cd Image-Processing-Toolkit
 ```
 
@@ -62,35 +54,16 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 
-## 6. How to Run
-
-Run the following command in the terminal:
+## 7. How to Run
 
 ```bash
 streamlit run main.py
 ```
 
-The application will open in your web browser.
-
-1. Upload an image.
-2. Select an image processing method from the sidebar.
-3. View the original and processed images.
-4. Download the processed image.
-
-## 7. Example
-
-The `examples` folder contains sample images used to demonstrate the image processing features.
-
-- Original Image: `examples/original.jpg`
-- Processed Image: `examples/result.png`
-
 ## 8. References
-
-- OpenCV Documentation: https://docs.opencv.org/
-- Streamlit Documentation: https://docs.streamlit.io/
-- NumPy Documentation: https://numpy.org/doc/
+- OpenCV: https://opencv.org/
+- Streamlit: https://streamlit.io/
+- NumPy: https://numpy.org/
 
 ## 9. Developer
-
-Image Processing Toolkit  
-Developed as an Open Source Software course project.
+wodjs0811-byte
